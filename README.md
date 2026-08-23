@@ -24,9 +24,15 @@ This project implements a smart thermostat system using a Raspberry Pi. The syst
 - Button-controlled user interaction
 
 ## Files
-- Thermostat.py - Main thermostat application
-- Thermostat_State_Machine.pdf - State machine design
-- CS350_Final_Project_Report.pdf - Architecture comparison report
+- 7-1 Final Project - Thermostat.py - Joshua Kelly.py - Main thermostat application
+- 7-1 Final Project - State Machine - Joshua Kelly.pdf - State machine design
+- 7-1 Final Project - Thermostat Lab - Joshua Kelly.docx - Architecture comparison report
+
+## Project Demonstration
+
+A video demonstration of the completed thermostat system can be viewed here:
+
+[Smart Thermostat Demonstration Video](https://youtube.com/shorts/HoJi7RJW03g?feature=share)
 
 ## Author
 Joshua Kelly
