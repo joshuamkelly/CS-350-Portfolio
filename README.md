@@ -28,9 +28,9 @@ The goal of this project was to design an embedded system that would be able to 
 
 ## Project Artifacts
 
-- Thermostat.py - Main thermostat application
-- Thermostat_State_Machine.pdf - State machine design
-- CS350_Final_Project_Report.pdf - Architecture comparison report
+- [7-1 Final Project - Thermostat.py - Joshua Kelly.py](7-1%20Final%20Project%20-%20Thermostat.py%20-%20Joshua%20Kelly.py) - Main thermostat application
+- [7-1 Final Project - State Machine - Joshua Kelly.pdf](7-1%20Final%20Project%20-%20State%20Machine%20-%20Joshua%20Kelly.pdf) - State machine design
+- [7-1 Final Project - Thermostat Lab - Joshua Kelly.docx](7-1%20Final%20Project%20-%20Thermostat%20Lab%20-%20Joshua%20Kelly.docx) - Thermostat lab report
 
 # Project Reflection
 
